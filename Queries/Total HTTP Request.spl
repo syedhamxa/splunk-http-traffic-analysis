@@ -1,0 +1,2 @@
+index="http_log" source="http.log.gz" host="DESKTOP-RGQOQ67" sourcetype="HTTP Log"
+| stats count as "HTTP Request"

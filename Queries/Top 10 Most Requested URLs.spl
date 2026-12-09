@@ -1,0 +1,4 @@
+source="http.log.gz" host="DESKTOP-RGQOQ67" index="http_log" sourcetype="HTTP Log"
+| stats count as "Top URI" by uri
+| sort - "Top URI"
+| head 10

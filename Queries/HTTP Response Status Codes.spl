@@ -1,0 +1,3 @@
+source="http.log.gz" host="DESKTOP-RGQOQ67" index="http_log" sourcetype="HTTP Log"
+| stats count as "Response Codes" by status
+| sort - "Response Codes"

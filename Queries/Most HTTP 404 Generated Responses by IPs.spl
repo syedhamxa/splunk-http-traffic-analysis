@@ -1,0 +1,4 @@
+index="http_log" source="http.log.gz" host="DESKTOP-RGQOQ67" sourcetype="HTTP Log" status=404
+| stats count as "404 Hits" by scr_ip
+| sort - "404 Hits"
+| head 10

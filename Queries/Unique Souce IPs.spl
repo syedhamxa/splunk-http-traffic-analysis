@@ -1,0 +1,3 @@
+index="http_log" source="http.log.gz" host="DESKTOP-RGQOQ67" sourcetype="HTTP Log"
+| stats count as "Uniqe source IP" by scr_ip
+| dedup scr_ip

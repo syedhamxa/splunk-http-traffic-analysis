@@ -1,0 +1,3 @@
+index="http_log" source="http.log.gz" host="DESKTOP-RGQOQ67" sourcetype="HTTP Log"
+| stats count as "More_Than_100_HTTP_Requests" by scr_ip
+| where More_Than_100_HTTP_Requests > 100

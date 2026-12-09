@@ -1,0 +1,4 @@
+index="http_log" source="http.log.gz" host="DESKTOP-RGQOQ67" sourcetype="HTTP Log"
+| stats count as "Top IPs" by scr_ip
+| sort - "Top IPs"
+| head 10
